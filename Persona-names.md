@@ -28,7 +28,7 @@ to:
 
 Pro: All will be consistent.
 
-Pro: Role is probably more humanizing/relate-able than just a name.
+Pro: Role is probably more humanizing/relate-able than just a name in this case where we're using just a short bit with limited context (versus personas used through a design project).
 
 Con: Roles might change later when we work on all personas big picture and make sure we have good coverage of different roles, regional names, sexes, etc.
 
