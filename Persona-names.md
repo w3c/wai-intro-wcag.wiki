@@ -1,9 +1,9 @@
 ## Background
-* [Purpose and Parameters (some "Requirements Analysis")](https://www.w3.org/WAI/GL/wiki/Persona_Quotes_for_2.1_Understanding_Documents#Purpose.2C_Parameters.2C_Format.2C_Examples])****
+* [Purpose and Parameters (some "Requirements Analysis")](https://www.w3.org/WAI/GL/wiki/Persona_Quotes_for_2.1_Understanding_Documents#Purpose.2C_Parameters.2C_Format.2C_Examples])
 * Some of the SCs relate to personas that we already have in [Stories of Web Users](https://www.w3.org/WAI/people-use-web/user-stories/). Some do not.
 * If a relevant persona exists in [Stories of Web Users](https://www.w3.org/WAI/people-use-web/user-stories/), it would be good to use that name and link to it.
 * We might create additional personas in the future. It would be better not to change names later. Therefore, if we do not have a relevant persona in [Stories of Web Users](https://www.w3.org/WAI/people-use-web/user-stories/), it would be better not to use a name at all.
-* It's a bit awkward to use names for some and not for others. (e.g., https://github.com/w3c/wai-intro-wcag/issues/7)
+* It's a bit awkward to use names for some and not for others. (e.g., [Persona name / no name](https://github.com/w3c/wai-intro-wcag/issues/7))
 
 ## Proposal
 Change the name of the person and "person" to a role, e.g.,<br/>change:
