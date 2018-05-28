@@ -1,10 +1,50 @@
 On this page:
-* [Proposed New Roles](#roles)
-* [Background](#background)
+* Background
+* Proposed Roles
 
 <hr/>
 
-## Proposed New Roles {#roles}
+## Background
+
+* [Purpose and Parameters (some "Requirements Analysis")](https://www.w3.org/WAI/GL/wiki/Persona_Quotes_for_2.1_Understanding_Documents#Purpose.2C_Parameters.2C_Format.2C_Examples])
+* Some of the SCs relate to personas that we already have in [Stories of Web Users](https://www.w3.org/WAI/people-use-web/user-stories/). Some do not.
+* If a relevant persona exists in [Stories](https://www.w3.org/WAI/people-use-web/user-stories/), it would be good to link to it.
+* We might create additional personas in the future. It would be better not to change names later. Therefore, if we do not have a relevant persona in [Stories](https://www.w3.org/WAI/people-use-web/user-stories/), it would be better not to use a name at all.
+* It's a bit awkward to use names for some and not for others. (e.g., [Persona name / no name](https://github.com/w3c/wai-intro-wcag/issues/7))
+
+## Proposal
+**Use roles not names.**
+
+* Where we don't have an existing persona, change "person" to a role. For example:
+
+change:
+> Person with limited movement in fingers:<br/>
+> Problem: "I can't move my fingers like that. I need another way to zoom in the map."
+
+to:
+> Delivery driver with limited movement in fingers:<br/>
+> Problem: "I can't move my fingers like that. I need another way to zoom in the map."
+
+* Where we have an existing persona, delete the name and start with the role. For example:
+
+change:
+> Yun, retiree with low contrast sensitivity:
+
+to:
+> Retiree with low contrast sensitivity:
+
+Pro: All will be consistent.
+
+Pro: Role is probably more humanizing/relate-able than just a name in this case where we're using just a short bit with limited context (versus personas used throughout a design project).
+
+Con: Roles might change later when we work on all personas big picture and make sure we have good coverage of different roles, regional names, sexes, etc.
+
+### Other options:
+* Take off all names and roles.<br/>Con: Boring. Less relate-able. Not persona-like.
+* Add just names (not roles) for those we don't have.<br/>Con: Role is probably more humanizing/relate-able than just a name in this case where we're using just a short bit with limited context.<br/>Con: Roles might change later when we work on all personas big picture and make sure we have good coverage of different issues.
+* Add names and roles for those we don't have.<br/>Con: Names would be one more thing to do now, and that might change later when we work on all personas big picture and make sure we have good coverage of different regional names, sexes, etc.
+
+## Proposed Roles
 
 We want to have a wide range of roles and situations. The table below helps manage that.
 
@@ -14,7 +54,7 @@ Notes:
 
 * We do not want to overlap with the other roles in Stories of Web Users: online shopper, online student, reporter (below), accountant at insurance company (below), middle school student (below), retiree (below), supermarket assistant (below).
 
-* Below currently adds: comic, gamer, parent, teacher, artist, politician, school playground aid
+* Below currently adds: parent, teacher, artist, politician, school playground aid, comic, gamer
 
   <table border=1 cellpadding=7>
     <tr>
@@ -108,43 +148,3 @@ Notes:
       <td valign=top><p>### 4.1.3 Status Messages (AA) <br> Ilya, who is blind and uses a screen reader:<br> Problem: &quot;I selected a class for the conference, but I can't tell if it got added to my schedule.&quot;<br> Works well: &quot;When I add a meeting to my calendar, I hear a confirmation.&quot;</p></td>
     </tr>
   </table>
-
-## Background {#background}
-
-* [Purpose and Parameters (some "Requirements Analysis")](https://www.w3.org/WAI/GL/wiki/Persona_Quotes_for_2.1_Understanding_Documents#Purpose.2C_Parameters.2C_Format.2C_Examples])
-* Some of the SCs relate to personas that we already have in [Stories of Web Users](https://www.w3.org/WAI/people-use-web/user-stories/). Some do not.
-* If a relevant persona exists in [Stories](https://www.w3.org/WAI/people-use-web/user-stories/), it would be good to use that name and link to it.
-* We might create additional personas in the future. It would be better not to change names later. Therefore, if we do not have a relevant persona in [Stories](https://www.w3.org/WAI/people-use-web/user-stories/), it would be better not to use a name at all.
-* It's a bit awkward to use names for some and not for others. (e.g., [Persona name / no name](https://github.com/w3c/wai-intro-wcag/issues/7))
-
-## Proposal
-**Use roles not names.**
-
-* Where we don't have an existing persona, change "person" to a role. For example:
-
-change:
-> Person with limited movement in fingers:<br/>
-> Problem: "I can't move my fingers like that. I need another way to zoom in the map."
-
-to:
-> Delivery driver with limited movement in fingers:<br/>
-> Problem: "I can't move my fingers like that. I need another way to zoom in the map."
-
-* Where we have an existing persona, delete the name and start with the role. For example:
-
-change:
-> Yun, retiree with low contrast sensitivity:
-
-to:
-> Retiree with low contrast sensitivity:
-
-Pro: All will be consistent.
-
-Pro: Role is probably more humanizing/relate-able than just a name in this case where we're using just a short bit with limited context (versus personas used throughout a design project).
-
-Con: Roles might change later when we work on all personas big picture and make sure we have good coverage of different roles, regional names, sexes, etc.
-
-### Other options:
-* Take off all names and roles.<br/>Con: Boring. Less relate-able. Not persona-like.
-* Add just names (not roles) for those we don't have.<br/>Con: Role is probably more humanizing/relate-able than just a name in this case where we're using just a short bit with limited context..<br/>Con: Roles might change later when we work on all personas big picture and make sure we have good coverage of different issues.
-* Add names and roles for those we don't have.<br/>Con: Names and roles might change later when we work on all personas big picture and make sure we have good coverage of different regional names, sexes, etc.
