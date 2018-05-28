@@ -14,7 +14,7 @@ Notes:
 
 * We do not want to overlap with the other roles in Stories of Web Users: online shopper, online student, reporter (below), accountant at insurance company (below), middle school student (below), retiree (below), supermarket assistant (below).
 
-Below currently adds: comic, gamer, parent, teacher, artist, politician, school playground aid
+* Below currently adds: comic, gamer, parent, teacher, artist, politician, school playground aid
 
   <table border=1 cellpadding=7>
     <tr>
