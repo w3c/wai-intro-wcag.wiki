@@ -7,17 +7,20 @@
 
 ## Proposal
 Change the name of the person and "person" to a role, e.g.,<br/>change:
-> Person with limited movement in fingers:
+> Person with limited movement in fingers:<br/>
 > Problem: "I can't move my fingers like that. I need another way to zoom in the map."
 
 to:
-> Delivery driver with limited movement in fingers:
+> Delivery driver with limited movement in fingers:<br/>
 > Problem: "I can't move my fingers like that. I need another way to zoom in the map."
 
 Pro: All will be consistent.
-Pro: Probably more humanizing/relate-able than just a name.
+
+Pro: Role is probably more humanizing/relate-able than just a name.
+
 Con: Roles might change later when we work on all personas big picture and make sure we have good coverage of different regional names, sexes, etc.
 
-### Another option: Add names (not roles) for those we don't have.
-Pro: All will have names.
-Con: Names might change later when we work on all personas big picture and make sure we have good coverage of different regional names, sexes, etc.
+### Other options:
+* Take off all names and roles.<br/>Con: Boring. Less relate-able. Not persona-like.
+* Add just names (not roles) for those we don't have.<br/>Con: Roles might change later when we work on all personas big picture and make sure we have good coverage of different issues.
+* Add names and roles for those we don't have.<br/>Con: Names and roles might change later when we work on all personas big picture and make sure we have good coverage of different regional names, sexes, etc.
