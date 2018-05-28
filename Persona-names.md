@@ -79,7 +79,7 @@ Below currently adds: comic, gamer, parent, teacher, artist, politician, school 
     </tr>
     <tr>
       <td valign=top><p>zoom map</p></td>
-      <td valign=top><p><b>Comic with cerebral palsy who uses a wheelchair:</b></p></td>
+      <td valign=top><p><b>Comic with cerebral palsy who has limited movement in fingers:</</b></p></td>
       <td valign=top><p>### 2.5.1 Pointer Gestures (A) <br> Person with limited movement in fingers:<br> Problem: &quot;I can't move my fingers like that. I need another way to zoom in the map.&quot;<br> Works well: &quot;Good thing there are buttons to zoom in and out.&quot;</p></td>
     </tr>
     <tr>
