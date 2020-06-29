@@ -1,6 +1,6 @@
 On this wiki page:
 * [Analysis](https://github.com/w3c/wai-intro-wcag/wiki/WCAG-Logo-Page-Updates#analysis)
-* [Content](https://github.com/w3c/wai-intro-wcag/wiki/WCAG-Logo-Page-Updates#content) i.e., draft new page text
+* **[Content](https://github.com/w3c/wai-intro-wcag/wiki/WCAG-Logo-Page-Updates#content) i.e., draft new page text**
 * [Wrapper](https://github.com/w3c/wai-intro-wcag/wiki/WCAG-Logo-Page-Updates#page-wrapper-options) i.e., page design and navigation
 
 ## Analysis
@@ -56,7 +56,8 @@ To learn more, please see:
 * **[Web Content Accessibility Guidelines (WCAG) Overview](https://www.w3.org/WAI/standards-guidelines/wcag/)**
 
 <br>
-_(For content providers: [Adding WCAG Conformance Logos](https://www.w3.org/WAI/standards-guidelines/wcag/conformance-logos) to your conent.)_
+
+<p><em>(For content providers: <a href="https://www.w3.org/WAI/standards-guidelines/wcag/conformance-logos">Adding WCAG Conformance Logos</a> to your conent.)</em></p>
 
 <hr>
 
