@@ -10,7 +10,7 @@ Therefore, improving these pages is an opportunity for improved education and ou
 
 A _different audience_ is people putting the logos on pages themselves.
 * Existing [W3C Web Content Accessibility Guidelines 2 Conformance Logos](https://www.w3.org/WAI/standards-guidelines/wcag/conformance-logos/) page
-* [Draft update](https://deploy-preview-46--wai-intro-wcag.netlify.app/standards-guidelines/wcag/conformance-logos/)
+* Draft update: [Adding WCAG Conformance Logos](https://deploy-preview-46--wai-intro-wcag.netlify.app/standards-guidelines/wcag/conformance-logos/)
 * [Diff](https://github.com/w3c/wai-intro-wcag/pull/46/files)
 
 _Note:_ Above uses the same page for WCAG 2.0 A and WCAG 2.1 A Conformance logos link location.
