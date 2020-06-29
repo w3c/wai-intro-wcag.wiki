@@ -35,14 +35,14 @@ Primary audience is people who do not know much about accessibility.
 
 H1/title: **WCAG 2 Level AA Conformance**
 
-2.1 icon: ![Level AA conformance, W3C-WAI Web Content Accessibility Guidelines 2.1](https://www.w3.org/WAI/wcag21/wcag2.1A-blue-v.png)<br>
-2.0 icon: ![Level AA conformance, W3C-WAI Web Content Accessibility Guidelines 2.0](https://www.w3.org/WAI/wcag2A-blue.png)
+2.1 icon: <img src="https://www.w3.org/WAI/wcag21/wcag2.1AA-blue-v.png" alt="Level AA conformance, W3C-WAI Web Content Accessibility Guidelines 2.1" width="88" height="32"/><br>
+2.0 icon: <img src="https://www.w3.org/WAI/wcag2AA-blue.png" alt="Level AA conformance, W3C-WAI Web Content Accessibility Guidelines 2.0" width="88" height="32"/>
 
 Web pages with one of these logos claim conformance to Web Content Accessibility Guidelines (WCAG) 2.1 or 2.0 at Level AA.
 
 **_Important note:_ Claims are not verified by W3C. Content providers are solely responsible for the use of these logos.**
 
-### About WCAG
+### About W3C WAI WCAG
 
 Web Content Accessibility Guidelines (WCAG) explains how to make web content more accessible to people with disabilities. WCAG covers web sites, applications, and other digital content. It is developed by the World Wide Web Consortium (W3C) W3C Web Accessibility Initiative (WAI). WCAG is an international standard.
 
