@@ -1,4 +1,4 @@
-On this page:
+On this wiki page:
 * [Analysis](https://github.com/w3c/wai-intro-wcag/wiki/WCAG-Logo-Page-Updates#analysis)
 * [Content](https://github.com/w3c/wai-intro-wcag/wiki/WCAG-Logo-Page-Updates#content) i.e., draft new page text
 * [Wrapper](https://github.com/w3c/wai-intro-wcag/wiki/WCAG-Logo-Page-Updates#page-wrapper-options) i.e., page design and navigation
