@@ -56,7 +56,7 @@ To learn more, please see:
 * **[Web Content Accessibility Guidelines (WCAG) Overview](https://www.w3.org/WAI/standards-guidelines/wcag/)**
 
 <br>
-_(For content providers: [Adding WCAG Conformance Logos](https://www.w3.org/WAI/standards-guidelines/wcag/conformance-logos))_
+_(For content providers: [Adding WCAG Conformance Logos](https://www.w3.org/WAI/standards-guidelines/wcag/conformance-logos) to your conent.)_
 
 <hr>
 
