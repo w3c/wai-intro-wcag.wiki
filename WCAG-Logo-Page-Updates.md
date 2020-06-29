@@ -1,6 +1,6 @@
 On this page:
-* [Analysis](https://github.com/w3c/wai-intro-wcag/wiki/WCAG-Logo-Page-Updates#analysis]
-* [Content](https://github.com/w3c/wai-intro-wcag/wiki/WCAG-Logo-Page-Updates#content] i.e., draft new page text
+* [Analysis](https://github.com/w3c/wai-intro-wcag/wiki/WCAG-Logo-Page-Updates#analysis)
+* [Content](https://github.com/w3c/wai-intro-wcag/wiki/WCAG-Logo-Page-Updates#content) i.e., draft new page text
 * [Wrapper](https://github.com/w3c/wai-intro-wcag/wiki/WCAG-Logo-Page-Updates#page-wrapper-options) i.e., page design and navigation
 
 ## Analysis
@@ -35,12 +35,12 @@ Primary audience is people who do not know much about accessibility.
 
 H1/title: **WCAG 2 Level AA Conformance**
 
-Icon: <img src="https://www.w3.org/WAI/wcag21/wcag2.1A-blue-v.png" alt="Level AA conformance, W3C-WAI Web Content Accessibility Guidelines 2.1"]
-Icon: <img src="https://www.w3.org/WAI/wcag2A-blue.png" alt="Level AA conformance, W3C-WAI Web Content Accessibility Guidelines 2.0"]
+2.1 icon: ![Level AA conformance, W3C-WAI Web Content Accessibility Guidelines 2.1](https://www.w3.org/WAI/wcag21/wcag2.1A-blue-v.png)<br>
+2.0 icon: ![Level AA conformance, W3C-WAI Web Content Accessibility Guidelines 2.0](https://www.w3.org/WAI/wcag2A-blue.png)
 
 Web pages with one of these logos claim conformance to Web Content Accessibility Guidelines (WCAG) 2.1 or 2.0 at Level AA.
 
-**Claims are not verified by W3C. Content providers are solely responsible for the use of these logos.**
+**_Important note:_ Claims are not verified by W3C. Content providers are solely responsible for the use of these logos.**
 
 ### About WCAG
 
@@ -56,9 +56,9 @@ To learn more, please see:
 * **[Web Content Accessibility Guidelines (WCAG) Overview](https://www.w3.org/WAI/standards-guidelines/wcag/)**
 
 <br>
-_(For content provides: [Adding WCAG Conformance Logos](https://www.w3.org/WAI/standards-guidelines/wcag/conformance-logos/))_
+_(For content providers: [Adding WCAG Conformance Logos](https://www.w3.org/WAI/standards-guidelines/wcag/conformance-logos))_
 
-<hr><hr>
+<hr>
 
 ## Page Wrapper Options
 
