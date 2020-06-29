@@ -1,11 +1,18 @@
-## Background
+On this page:
+* [Analysis](https://github.com/w3c/wai-intro-wcag/wiki/WCAG-Logo-Page-Updates#analysis]
+* [Content](https://github.com/w3c/wai-intro-wcag/wiki/WCAG-Logo-Page-Updates#content] i.e., draft new page text
+* [Wrapper](https://github.com/w3c/wai-intro-wcag/wiki/WCAG-Logo-Page-Updates#page-wrapper-options) i.e., page design and navigation
+
+## Analysis
+
+### Background
 
 Existing pages:
 1. https://www.w3.org/WAI/WCAG2A-Conformance
 2. https://www.w3.org/WAI/WCAG2AA-Conformance
 3. https://www.w3.org/WAI/WCAG2AAA-Conformance
 
-[2](https://www.w3.org/WAI/WCAG2AA-Conformance) gets a fairly high number of visits, and [1](https://www.w3.org/WAI/WCAG2A-Conformance) gets some, too.
+Page [2](https://www.w3.org/WAI/WCAG2AA-Conformance) gets a fairly high number of visits, and [1](https://www.w3.org/WAI/WCAG2A-Conformance) gets some, too.
 Therefore, improving these pages is an opportunity for improved education and outreach.
 
 A _different audience_ is people putting the logos on pages themselves.
@@ -13,16 +20,45 @@ A _different audience_ is people putting the logos on pages themselves.
 * Draft update: [Adding WCAG Conformance Logos](https://deploy-preview-46--wai-intro-wcag.netlify.app/standards-guidelines/wcag/conformance-logos/)
 * [Diff](https://github.com/w3c/wai-intro-wcag/pull/46/files)
 
-_Note:_ Above uses the same page for WCAG 2.0 A and WCAG 2.1 A Conformance logos link location.
-
-## Audience
+### Audience
 
 Primary audience is people who do not know much about accessibility.
 
-## Goals/Objectives
+### Goals/Objectives
 
 1. Educate people about web accessibility (briefly), and point them to specific WAI resources to learn more.
 2. Communicate clearly what the logos mean.
+
+<hr>
+
+## Content
+
+H1/title: **WCAG 2 Level AA Conformance**
+
+Icon: <img src="https://www.w3.org/WAI/wcag21/wcag2.1A-blue-v.png" alt="Level AA conformance, W3C-WAI Web Content Accessibility Guidelines 2.1"]
+Icon: <img src="https://www.w3.org/WAI/wcag2A-blue.png" alt="Level AA conformance, W3C-WAI Web Content Accessibility Guidelines 2.0"]
+
+Web pages with one of these logos claim conformance to Web Content Accessibility Guidelines (WCAG) 2.1 or 2.0 at Level AA.
+
+**Claims are not verified by W3C. Content providers are solely responsible for the use of these logos.**
+
+### About WCAG
+
+Web Content Accessibility Guidelines (WCAG) explains how to make web content more accessible to people with disabilities. WCAG covers web sites, applications, and other digital content. It is developed by the World Wide Web Consortium (W3C) W3C Web Accessibility Initiative (WAI). WCAG is an international standard.
+
+There are three levels of conformance:
+* Level A is the minimum level of conformance.
+* Level AA includes all Level A and AA requirements. Many organizations strive to meet Level AA.
+* Level AAA includes all Level A, AA, and AAA requirements.
+
+To learn more, please see:
+* **[Introduction to Web Accessibility](https://www.w3.org/WAI/fundamentals/accessibility-intro/)**
+* **[Web Content Accessibility Guidelines (WCAG) Overview](https://www.w3.org/WAI/standards-guidelines/wcag/)**
+
+<br>
+_(For content provides: [Adding WCAG Conformance Logos](https://www.w3.org/WAI/standards-guidelines/wcag/conformance-logos/))_
+
+<hr><hr>
 
 ## Page Wrapper Options
 
