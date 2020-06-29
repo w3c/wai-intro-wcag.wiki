@@ -35,8 +35,8 @@ Primary audience is people who do not know much about accessibility.
 
 H1/title: **WCAG 2 Level AA Conformance**
 
-2.1 icon: <img src="https://www.w3.org/WAI/wcag21/wcag2.1AA-blue-v.png" alt="Level AA conformance, W3C-WAI Web Content Accessibility Guidelines 2.1" width="88" height="32"/><br>
-2.0 icon: <img src="https://www.w3.org/WAI/wcag2AA-blue.png" alt="Level AA conformance, W3C-WAI Web Content Accessibility Guidelines 2.0" width="88" height="32"/>
+2.1 icon: <img src="https://www.w3.org/WAI/wcag21/wcag2.1AA-blue-v.png" alt="W3C WAI-AA WCAG 2.1" width="88" height="32"/><br>
+2.0 icon: <img src="https://www.w3.org/WAI/wcag2AA-blue.png" alt="W3C WAI-AA WCAG 2.0" width="88" height="32"/>
 
 Web pages with one of these logos claim conformance to Web Content Accessibility Guidelines (WCAG) 2.1 or 2.0 at Level AA.
 
