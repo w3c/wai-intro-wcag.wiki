@@ -52,7 +52,7 @@ To learn more, please see:
 
 <br>
 
-<p><em>(For content providers: <a href="https://www.w3.org/WAI/standards-guidelines/wcag/conformance-logos">Adding WCAG Conformance Logos</a> to your conent.)</em></p>
+<p><em>(For content providers: <a href="https://www.w3.org/WAI/standards-guidelines/wcag/conformance-logos">Adding WCAG Conformance Logos</a> to your content.)</em></p>
 
 <hr>
 
