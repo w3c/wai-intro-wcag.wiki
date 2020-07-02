@@ -62,7 +62,8 @@ To learn more, please see:
 * W3C logo and WAI logo (left aligned)
 * WAI tagline, long version: "Strategies, standards, and supporting resources to make the Web accessible to people with disabilities."
 * Blue background full width (e.g., [ART](https://www.w3.org/WAI/atag/report-tool/))
-* No other site navigation
+* No other site navigation at the top or left
+* Probably WAI footer
 
 Rationale: Keep it very simple and avoid clutter.
 
